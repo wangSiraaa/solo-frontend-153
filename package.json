@@ -1,0 +1,18 @@
+{
+  "name": "oral-history-catalog-153",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "口述史展览四种地方话校录台：静默回查、借链来源、展厅当日换带限制",
+  "scripts": {
+    "start": "node server.mjs",
+    "serve": "node server.mjs",
+    "build": "node scripts/build.mjs",
+    "test": "node --test test/",
+    "budget": "node scripts/budget.mjs",
+    "e2e": "node scripts/e2e.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

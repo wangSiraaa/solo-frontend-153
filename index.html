@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>口述史校录台 · 静默回查与展厅换带</title>
+<meta name="description" content="四种地方话 × 32 校次 = 128 本校本的浏览器校录台：借链静默回查、来源校次号、收录送审与展厅当日换带限制。">
+<link rel="stylesheet" href="./dist/styles.css">
+</head>
+<body>
+<header class="top">
+  <h1>口述史校录台</h1>
+  <span class="sub" id="top-meta">四种地方话 · 128 校本 · 300 句初稿</span>
+  <nav class="tabs" aria-label="主导航">
+    <button type="button" data-view="desk" data-testid="nav-desk">校录台</button>
+    <button type="button" data-view="intake" data-testid="nav-intake">收录台</button>
+    <button type="button" data-view="hall" data-testid="nav-hall">展厅</button>
+    <button type="button" data-view="drill" data-testid="nav-drill">演练核稿</button>
+    <button type="button" data-view="quote" data-testid="nav-quote">两套报价</button>
+  </nav>
+</header>
+<main id="view" data-testid="view"></main>
+<footer class="foot">
+  静默是口述者刻意留下的记载：回查遇空记载即停在该本校次并标静默，绝不向下念借来的旧译文；借链绕回仍无文字才报缺译。
+  收录台仅送有来源句（含带源静默）；展厅按当日可换带语种决定能否新增送审条目，旧送审号跨语种仍可读回原句与原来源。
+</footer>
+<div id="toast" class="toast" role="status" aria-live="polite" data-testid="toast"></div>
+<script type="module" src="./dist/app.js"></script>
+</body>
+</html>
